@@ -1,6 +1,6 @@
 <h1>Hi, I'm Max! </h1>
 
-<p>Here are a series of some of my different home lab projects</p>
+<p>Here are a series of some of my different home lab projects which I invite you to look at.</p>
 
 <h2>Projects:</h2>
   <ul>
