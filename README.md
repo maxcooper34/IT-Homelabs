@@ -1,1 +1,15 @@
-# IT-Homelab
+<h1>Hi, I'm Max! </h1>
+
+<p>Here are a series of some of my different home lab projects</p>
+
+<h2>Projects:</h2>
+  <ul>
+    <li>Windows Troubleshooting</li>
+    <li>Active Directory Using Windows Server 2025</li>
+    <li>Networking & Troubleshooting</li>
+  </ul>
+
+
+
+
+<h2> Connect with me:</h2>
