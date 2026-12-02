@@ -1,6 +1,6 @@
 <h1>Hi, I'm Max! </h1>
 
-<p>Here are a series of some of my different home lab projects which I invite you to look at.</p>
+<p>Here are a series of some of the different homelab projects I've worked on. These covers Troubleshooting, Active Directory, Networking, and Windows Commands</p>
 
 <h2>Projects:</h2>
   <ul>
