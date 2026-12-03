@@ -1,6 +1,6 @@
 <h1>Hi, I'm Max! </h1>
 
-<p>Here are a couple of different homelab projects highlighting the skills and knowledge I've learned in IT so far. This will continue to evolve over time. These labs specifically cover Troubleshooting with Ticketing and setting up Active Directory</p>
+<p>Here are a couple of different homelab projects highlighting the skills and knowledge I've learned in IT so far. This will continue to evolve over time. These labs specifically cover Troubleshooting with Ticketing and setting up Active Directory.</p>
 
 <h2>Projects:</h2>
   <ul>
