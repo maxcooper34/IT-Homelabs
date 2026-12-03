@@ -4,7 +4,7 @@
 
 <h2>Projects:</h2>
   <ul>
-    <li><a href="https://github.com/maxcooper34/WindowsTroubleshooting/blob/main/README.md">Windows Troubleshooting & Configurations</a></li>
+    <li><a href="https://github.com/maxcooper34/WindowsTroubleshooting/blob/main/README.md">Windows Troubleshooting Ticketing System</a></li>
     <li>Active Directory Using Windows Server 2025</li>
   </ul>
 
